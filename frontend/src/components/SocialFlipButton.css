@@ -1,0 +1,124 @@
+/* ==========================================================================
+   SOCIAL FLIP BUTTONS — GLOW BORDERS & SPRING 3D CARD FLIPS
+   ========================================================================== */
+
+.social-flip-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-top: var(--space-md);
+}
+
+.social-flip-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: var(--radius-lg);
+  background-color: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 8px 10px;
+  box-shadow: var(--shadow-sm);
+  overflow: visible;
+}
+
+/* Border Lines Container */
+.social-flip-borders {
+  position: absolute;
+  inset: -1px;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  pointer-events: none;
+}
+
+.social-flip-border-line {
+  position: absolute;
+  height: 1.5px;
+  width: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+}
+
+.social-flip-border-line--top {
+  top: 0;
+  left: 0;
+}
+
+.social-flip-border-line--bottom {
+  bottom: 0;
+  left: 0;
+}
+
+/* Flip Node Item */
+.social-flip-item {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+}
+
+.social-flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* Front & Back Faces */
+.social-flip-front,
+.social-flip-back {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-family);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.social-flip-front {
+  background-color: rgba(255, 255, 255, 0.12);
+  color: var(--color-white);
+  border: 1.5px solid rgba(255, 255, 255, 0.18);
+}
+
+.social-flip-back {
+  background-color: var(--color-primary-green);
+  color: var(--color-white);
+  border: 1.5px solid var(--color-primary-green);
+  font-size: 0.875rem;
+}
+
+.social-flip-back svg {
+  display: block;
+}
+
+/* Tooltip */
+.social-flip-tooltip {
+  position: absolute;
+  left: 50%;
+  z-index: 100;
+  white-space: nowrap;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-white);
+  color: var(--color-dark-forest);
+  padding: 0.25rem 0.625rem;
+  font-size: 0.6875rem;
+  font-family: var(--font-family);
+  font-weight: 700;
+  box-shadow: var(--shadow-lg);
+  border: 1.5px solid var(--color-soft-green);
+}
+
+.social-flip-tooltip-arrow {
+  position: absolute;
+  bottom: -4.5px;
+  left: 50%;
+  transform: translateX(-50%) rotate(45deg);
+  height: 7px;
+  width: 7px;
+  background-color: var(--color-white);
+  border-right: 1.5px solid var(--color-soft-green);
+  border-bottom: 1.5px solid var(--color-soft-green);
+}

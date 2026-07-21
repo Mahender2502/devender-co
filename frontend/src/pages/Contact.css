@@ -1,0 +1,160 @@
+/* ==========================================================================
+   CONTACT PAGE — SAGE GREEN PALETTE
+   ========================================================================== */
+
+.contact__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3xl);
+  align-items: start;
+  margin-bottom: var(--space-4xl);
+}
+
+.contact__title {
+  font-size: 2.125rem;
+  margin-bottom: var(--space-sm);
+  color: var(--color-text-dark);
+}
+
+.contact__intro {
+  font-size: 1.0625rem;
+  color: var(--color-text-muted);
+  line-height: 1.75;
+  margin-bottom: var(--space-2xl);
+}
+
+.contact__cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.contact__card {
+  display: flex;
+  gap: var(--space-md);
+  align-items: flex-start;
+  padding: var(--space-lg);
+  background-color: var(--color-white);
+  border: 1.5px solid var(--color-soft-green);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-base);
+}
+
+.contact__card:hover {
+  border-color: var(--color-primary-green);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.contact__card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-light-bg);
+  color: var(--color-primary-green);
+  flex-shrink: 0;
+}
+
+.contact__card h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 2px;
+  color: var(--color-text-dark);
+}
+
+.contact__card p {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0;
+  line-height: 1.6;
+}
+
+.contact__card a {
+  color: var(--color-text-dark);
+  font-weight: 600;
+  transition: color var(--transition-fast);
+}
+
+.contact__card a:hover {
+  color: var(--color-primary-green);
+}
+
+/* Form */
+.contact__form-wrapper {
+  background-color: var(--color-white);
+  border: 1.5px solid var(--color-soft-green);
+  border-radius: var(--radius-xl);
+  padding: var(--space-2xl);
+  box-shadow: var(--shadow-md);
+}
+
+.contact__form-header {
+  margin-bottom: var(--space-xl);
+  padding-bottom: var(--space-sm);
+  border-bottom: 1px solid var(--color-light-bg);
+}
+
+.contact__form-header h3 {
+  font-size: 1.5rem;
+  margin-bottom: var(--space-xs);
+  color: var(--color-text-dark);
+}
+
+.contact__form-header p {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0;
+}
+
+.contact__status {
+  padding: var(--space-md) var(--space-lg);
+  border-radius: var(--radius-md);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  margin-bottom: var(--space-lg);
+}
+
+.contact__status--success {
+  background-color: var(--color-light-bg);
+  border: 1.5px solid var(--color-soft-green);
+  color: var(--color-primary-green);
+}
+
+.contact__status--error {
+  background-color: #FDEDEC;
+  border: 1.5px solid #F5B7B1;
+  color: #78281F;
+}
+
+.contact__submit {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1rem;
+}
+
+.contact__submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Map */
+.contact__map-section {
+  margin-top: var(--space-2xl);
+}
+
+.contact__map-container {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 1.5px solid var(--color-soft-green);
+}
+
+@media (max-width: 1024px) {
+  .contact__grid {
+    grid-template-columns: 1fr;
+  }
+}

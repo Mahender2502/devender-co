@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Service Cards</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest-900:#0f2622; --forest-800:#16332d; --forest-700:#1f423a;
+  --sage-500:#7fa88f; --sage-300:#b7d0c1; --gold-500:#c9a05f;
+  --cream-100:#f7f4ee; --cream-50:#fbf9f5; --ink:#16332d;
+}
+*{box-sizing:border-box;}
+body{margin:0;font-family:'Inter',sans-serif;background:var(--cream-100);color:var(--ink);padding:64px 24px;}
+.grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+@media (max-width:900px){.grid{grid-template-columns:1fr;}}
+.card-tilt{
+  position:relative;background:linear-gradient(160deg,#fff 0%,var(--cream-50) 100%);
+  border-radius:20px;padding:36px 30px 30px;border:1px solid rgba(22,51,45,0.08);
+  box-shadow:0 1px 2px rgba(15,38,34,0.06),0 12px 24px -12px rgba(15,38,34,0.18);
+  transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.8,.2,1), box-shadow .45s ease;
+}
+.card-tilt:hover{transform:perspective(900px) rotateX(4deg) rotateY(-4deg) translateY(-6px);
+  box-shadow:0 30px 50px -20px rgba(15,38,34,0.35);}
+.icon-badge-3d{width:60px;height:60px;border-radius:16px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(150deg,var(--forest-700),var(--forest-900));
+  box-shadow:0 10px 20px -8px rgba(15,38,34,0.5), inset 0 1px 0 rgba(255,255,255,0.15);
+  margin-bottom:22px;transform:translateZ(30px);}
+.icon-badge-3d svg{width:28px;height:28px;stroke:var(--sage-300);}
+.card-tilt h3{font-family:'Fraunces',serif;font-weight:600;font-size:1.28rem;margin:0 0 10px;color:var(--forest-900);}
+.card-tilt p{font-size:0.94rem;line-height:1.55;color:#5b6b65;margin:0 0 22px;}
+.learn-link{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:0.9rem;color:var(--forest-800);
+  text-decoration:none;padding-top:16px;border-top:1px solid rgba(22,51,45,0.1);width:100%;
+  transition:gap .25s ease,color .25s ease;}
+.card-tilt:hover .learn-link{gap:11px;color:var(--gold-500);}
+.learn-link svg{width:16px;height:16px;}
+</style>
+</head>
+<body>
+<div class="grid">
+  <div class="card-tilt">
+    <div class="icon-badge-3d">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
+    </div>
+    <h3>Book-Keeping & Financial Accounting</h3>
+    <p>Comprehensive bookkeeping, financial accounting, and outsourced accounting solutions tailored to your business needs.</p>
+    <a class="learn-link" href="#">Learn More
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+  </div>
+</div>
+</body>
+</html>

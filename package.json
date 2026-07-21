@@ -1,0 +1,16 @@
+{
+  "name": "devender-and-co",
+  "version": "1.0.0",
+  "description": "Devender and Co Chartered Accountant Firm Website - Full Stack",
+  "private": true,
+  "scripts": {
+    "dev:backend": "node backend/server.js",
+    "dev:frontend": "node frontend/node_modules/vite/bin/vite.js --cwd frontend",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "start": "node backend/server.js",
+    "build": "node frontend/node_modules/vite/bin/vite.js build frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

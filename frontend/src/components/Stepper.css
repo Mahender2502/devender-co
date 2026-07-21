@@ -1,0 +1,104 @@
+/* ==========================================================================
+   STEPPER COMPONENT — REACT BITS STACKED LAYOUT
+   ========================================================================== */
+
+.stepper {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+}
+
+.stepper__indicators {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+  position: relative;
+}
+
+.stepper__indicator-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-soft-green);
+  background-color: var(--color-white);
+  color: var(--color-text-muted);
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 0.8125rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  z-index: 2;
+}
+
+.stepper__indicator-circle.active {
+  border-color: var(--color-primary-green);
+  background-color: var(--color-light-bg);
+  color: var(--color-primary-green);
+  box-shadow: 0 0 0 4px rgba(101, 146, 135, 0.15);
+}
+
+.stepper__indicator-circle.completed {
+  border-color: var(--color-primary-green);
+  background-color: var(--color-primary-green);
+  color: var(--color-white);
+}
+
+.stepper__indicator-line {
+  flex: 1;
+  height: 2px;
+  background-color: var(--color-soft-green);
+  margin: 0 var(--space-xs);
+  z-index: 1;
+  transition: background-color var(--transition-fast);
+}
+
+.stepper__indicator-line.completed {
+  background-color: var(--color-primary-green);
+}
+
+/* Content Area */
+.stepper__content {
+  min-height: 110px;
+  margin-bottom: var(--space-md);
+}
+
+.stepper__step-content h4 {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--color-dark-forest);
+  margin-bottom: var(--space-xs);
+}
+
+.stepper__step-content p {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+/* Navigation Controls */
+.stepper__nav {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  border-top: 1px solid var(--color-light-bg);
+  padding-top: var(--space-sm);
+}
+
+.stepper__nav-btn {
+  padding: 0.4rem 1rem !important;
+  font-size: 0.75rem !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+.stepper__nav-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none !important;
+}
